@@ -4,7 +4,7 @@ This guide explains how to use the Sound Visualisation Generator (SVG) interface
 The project is currently in **early development**, and the application is in a **prototype stage**.  
 The graphical interface is implemented, but functionality such as audio processing and video generation is not yet connected.
 
----
+***
 
 ## Launching the Application
 
@@ -15,7 +15,7 @@ python3 main.py
 ```
 You should see the current GUI, which is built using *CustomTkinter* and represents the planned layout of the final application.
 
-***
+
 ## Typical Workflow Plan
 
 Once fully implemented, the expected workflow will be:
@@ -25,7 +25,7 @@ Once fully implemented, the expected workflow will be:
 - Preview the visual output
 - Generate and save the final video
 
-***
+
 
 ## Current Limitations
 
