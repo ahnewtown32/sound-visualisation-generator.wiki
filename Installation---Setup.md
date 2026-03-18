@@ -22,7 +22,7 @@ python3 --version
 
 
 
-## Clone the Repository
+### Clone the Repository
 
 First clone the repository from GitHub:
 
@@ -31,7 +31,7 @@ git clone https://github.com/ahnewtown32/sound-visualisation-generator.git
 cd sound-visualisation-generator
 ```
 
-## Run the Setup Script
+### Run the Setup Script
 
 The repository includes a setup script that prepares the development environment automatically.
 Run:
@@ -65,7 +65,7 @@ python3 main.py
 The GUI should be viewable.
 
 
-## Activating the Virtual Environment Later
+### Activating the Virtual Environment Later
 
 If you open a new terminal session and activate the virtual environment manually, you can run the app and/or tests.
 
