@@ -1,4 +1,4 @@
-# Installation / Setup
+# First Things First! 
 
 This page explains how to set up the development environment and run the application locally.
 
