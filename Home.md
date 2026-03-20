@@ -80,7 +80,7 @@ python3 main.py
 ## Documentation
 
 More detailed documentation is available in the following pages:
-- Installation / Setup
+- [Installation / Setup](https://github.com/ahnewtown32/sound-visualisation-generator/wiki/Installation---Setup)
 - User Guide
 - Developer Guide
 - Architecture
