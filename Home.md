@@ -81,11 +81,9 @@ python3 main.py
 
 More detailed documentation is available in the following pages:
 - [Installation / Setup](https://github.com/ahnewtown32/sound-visualisation-generator/wiki/Installation---Setup)
-- User Guide
-- Developer Guide
-- Architecture
+- [User Guide](https://github.com/ahnewtown32/sound-visualisation-generator/wiki/User-Guide)
 - Testing & CI & Docker
-[links TBD]
+
 
 ## Contributing
 
