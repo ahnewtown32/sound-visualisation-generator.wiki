@@ -27,13 +27,30 @@ Each release includes:
 
 ---
 
-## macOS Security Notice
+## macOS Security Warning
 
-macOS may block the application the first time it is opened.
+When opening the application on macOS, you may see:
 
-This is expected because the app is not code-signed.
+"SoundVisualiser.app cannot be opened because it is from an unidentified developer"
 
-👉 See: **Running on macOS** page for full instructions
+### Why this happens
+
+macOS uses a security feature called Gatekeeper which blocks unsigned applications.
+
+### How to fix
+
+1. Open System Settings → Privacy & Security  
+2. Click "Open Anyway"  
+3. Confirm the prompt  
+
+### Alternative
+
+- Right-click the app → Open → Open
+
+## More Information
+
+For additional details, see Apple’s official documentation:
+[Open apps safely on your Mac](https://support.apple.com/en-gb/102445)
 
 ---
 
