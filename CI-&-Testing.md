@@ -32,9 +32,9 @@ GitHub Actions is used to automatically run checks on pushes and pull
 requests.
 
 The CI pipeline performs the following steps: - Installs project
-dependencies\
-- Runs linting checks (ruff)\
-- Runs formatting checks\
+dependencies
+- Runs linting checks (ruff)
+- Runs formatting checks
 - Executes the test suite (pytest)
 
 This helps ensure that changes do not introduce errors into the
@@ -48,9 +48,9 @@ The project includes tests for the graphical interface built with
 CustomTkinter.
 
 These tests currently verify: - The application can be created
-successfully\
-- The window title is correct\
-- Default values are set correctly\
+successfully
+- The window title is correct
+- Default values are set correctly
 - Sliders initialise with expected values
 
 ------------------------------------------------------------------------
@@ -97,8 +97,8 @@ if sys.platform.startswith("linux") and os.environ.get("DISPLAY") is None:
 
 ## Why This Approach Is Used
 
-This ensures: - CI does not fail due to environment limitations\
-- GUI tests still run locally\
+This ensures: - CI does not fail due to environment limitations
+- GUI tests still run locally
 - The pipeline remains stable
 
 ------------------------------------------------------------------------
@@ -138,16 +138,16 @@ This ensures proper cleanup of resources.
 
 At this stage, GUI tests only cover basic functionality.
 
-They do not yet include: - Button interactions\
-- File selection\
-- Event-driven behaviour\
+They do not yet include: - Button interactions
+- File selection
+- Event-driven behaviour
 - Full pipeline integration
 
 ------------------------------------------------------------------------
 
 ## Summary
 
-The testing setup: - Uses automated tools (pytest, ruff, CI)\
-- Handles GUI limitations in CI environments\
-- Ensures stable and reliable testing\
+The testing setup: - Uses automated tools (pytest, ruff, CI)
+- Handles GUI limitations in CI environments
+- Ensures stable and reliable testing
 - Requires local testing for full GUI validation
