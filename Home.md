@@ -48,9 +48,9 @@ The project is currently in the **early prototype stage**.
 
 ### In Progress
 
-- Audio feature extraction
-- Perlin noise visual generation
-- Video rendering pipeline
+- Audio feature extraction (functional)
+- Perlin noise visual generation (in progress)
+- Video rendering pipeline (functional for circle animation)
 
 ***
 
@@ -82,7 +82,7 @@ python3 main.py
 More detailed documentation is available in the following pages:
 - [Installation / Setup](https://github.com/ahnewtown32/sound-visualisation-generator/wiki/Installation---Setup)
 - [User Guide](https://github.com/ahnewtown32/sound-visualisation-generator/wiki/User-Guide)
-- Testing & CI & Docker
+- [CI and Testing](https://github.com/ahnewtown32/sound-visualisation-generator/wiki/CI-&-Testing)
 
 
 ## Contributing
