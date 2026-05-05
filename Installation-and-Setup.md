@@ -2,8 +2,8 @@
 
 This page explains how to set up the development environment and run the application locally.
 
-The project currently supports **Linux and macOS environments**.  
-Windows has not yet been tested.
+The project currently supports **Linux, Windows and macOS environments**.  
+Any environments not mentioned have not yet been tested.
 
 
 ## Prerequisites
