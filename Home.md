@@ -17,17 +17,18 @@ Current interface elements include:
 
 - Audio file selection
 - Visual parameter sliders
-  - Scale
-  - Speed
-  - Detail
+  - Thickness
+  - Volume
+  - Modulation
 - Colour modes
-  - Blue
-  - Purple
-  - Grayscale
-- Preview window placeholder
-- Video generation button
+  - Red
+  - Green
+  - Cayon
+  - White
 
-At the moment these controls are **interface placeholders** and do not yet trigger the final visualisation pipeline.
+- Preview window placeholder
+- Video generation Toggle switch
+
 
 
 ***
