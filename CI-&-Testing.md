@@ -132,16 +132,7 @@ app.destroy()
 
 This ensures proper cleanup of resources.
 
-------------------------------------------------------------------------
 
-## Current Limitations
-
-At this stage, GUI tests only cover basic functionality.
-
-They do not yet include: - Button interactions
-- File selection
-- Event-driven behaviour
-- Full pipeline integration
 
 ------------------------------------------------------------------------
 
